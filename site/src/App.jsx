@@ -75,7 +75,7 @@ function Nav() {
   useEffect(() => { const on = () => setS(window.scrollY > 10); on(); window.addEventListener("scroll", on, { passive: true }); return () => window.removeEventListener("scroll", on); }, []);
   return (
     <motion.header initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease }}
-      className={`fixed inset-x-0 top-0 z-50 transition-[background,box-shadow] duration-300 ${s ? "bg-white/85 shadow-[0_1px_0_rgba(0,0,0,.06)] backdrop-blur-xl" : ""}`}>
+      className={`fixed inset-x-0 top-7 z-50 transition-[background,box-shadow] duration-300 ${s ? "bg-white/85 shadow-[0_1px_0_rgba(0,0,0,.06)] backdrop-blur-xl" : ""}`}>
       <div className="mx-auto flex h-16 max-w-[1240px] items-center gap-3 px-5 sm:h-[76px] sm:px-8">
         <a href="#top" className="d flex items-center gap-2.5 text-[26px] leading-none tracking-[-0.02em]"><img src="icon.jpg" alt="" className="h-9 w-9 rounded-[10px]" />BitePal</a>
         <span className="hidden text-[15px] text-soft sm:block">ad sprint</span>
@@ -334,10 +334,19 @@ function Built() {
   );
 }
 
+function ConceptStrip() {
+  return (
+    <div className="fixed inset-x-0 top-0 z-[60] flex h-7 items-center justify-center gap-1.5 border-b border-white/10 bg-[#0b0b0c] px-3 text-center text-[12px] leading-none text-white/80" style={{ fontFamily: "system-ui, sans-serif" }}>
+      <span>Concept by <a href="https://dhruvpaleja.vercel.app" className="text-white underline underline-offset-2">Dhruv Paleja</a> &middot; not BitePal&rsquo;s official site</span>
+    </div>
+  );
+}
+
 export default function App() {
   useSmoothScroll();
   return (
     <>
+      <ConceptStrip />
       <Nav />
       <main>
         <Hero />
