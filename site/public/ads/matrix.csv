@@ -1,0 +1,13 @@
+days,ad_set,concept,ad,file,size,copy,primary_text,headline,decides_it
+1-3,AS-saw,Saw that,saw-story,bitepal-saw-story.mp4,1080x1920,A,"Your raccoon saw that 11pm snack. Snap your food, get the calories in seconds, and let a slightly judgy raccoon keep you honest.",Get your food buddy,cost per trial
+1-3,AS-saw,Saw that,saw-feed,bitepal-saw-feed.mp4,1080x1350,A,"Your raccoon saw that 11pm snack. Snap your food, get the calories in seconds, and let a slightly judgy raccoon keep you honest.",Get your food buddy,cost per trial
+1-3,AS-saw,Saw that,saw-image,bitepal-saw-feed-4x5.jpg,1080x1350,A,"Your raccoon saw that 11pm snack. Snap your food, get the calories in seconds, and let a slightly judgy raccoon keep you honest.",Get your food buddy,cost per trial
+1-3,AS-streak,Streak,streak-story,bitepal-streak-story.mp4,1080x1920,A,"Day 12. The raccoon is proud. Ish. Streaks, daily challenges and a raccoon who notices when you show up.",Start your streak,cost per trial
+1-3,AS-streak,Streak,streak-feed,bitepal-streak-feed.mp4,1080x1350,A,"Day 12. The raccoon is proud. Ish. Streaks, daily challenges and a raccoon who notices when you show up.",Start your streak,cost per trial
+1-3,AS-streak,Streak,streak-image,bitepal-streak-feed-4x5.jpg,1080x1350,A,"Day 12. The raccoon is proud. Ish. Streaks, daily challenges and a raccoon who notices when you show up.",Start your streak,cost per trial
+1-3,AS-lie,Nice try,lie-story,bitepal-lie-story.mp4,1080x1920,A,"POV: you lie to your calorie app. Snap a photo and BitePal reads the plate: calories, carbs, fats and protein.",Snap your next meal,cost per trial
+1-3,AS-lie,Nice try,lie-feed,bitepal-lie-feed.mp4,1080x1350,A,"POV: you lie to your calorie app. Snap a photo and BitePal reads the plate: calories, carbs, fats and protein.",Snap your next meal,cost per trial
+1-3,AS-lie,Nice try,lie-image,bitepal-lie-feed-4x5.jpg,1080x1350,A,"POV: you lie to your calorie app. Snap a photo and BitePal reads the plate: calories, carbs, fats and protein.",Snap your next meal,cost per trial
+4-7,all,all,pause rule,,,,"Pause any ad above 2x the account median cost per trial; leave the rest untouched.",,cost per trial
+8-10,winner,winning concept,copy B and C,same files,,B/C,"See the ad board for B and C per concept.",,"cost per trial, then trial-to-paid"
+11-14,winner,winning concept,ES/FR/PT versions,same layouts re-rendered,,A,"Translate the winning copy into the languages the companion ads already run in.",,cost per trial by country
